@@ -2,7 +2,7 @@
 
 **Software Engineer — Backend, AWS & GCP Cloud**
 
-[hi@agok.dev](mailto:hi@agok.dev) · [LinkedIn](https://www.linkedin.com/in/gokhaleajinkya/) · Stuttgart, Germany
+[hi@agok.dev](mailto:hi@agok.dev) · [LinkedIn](https://www.linkedin.com/in/gokhaleajinkya/) · [agok.dev](https://agok.dev) · Stuttgart, Germany
 
 ---
 
