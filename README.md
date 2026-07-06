@@ -10,11 +10,35 @@
 
 Master's student at **University of Stuttgart**, working on my thesis: *Model-Driven Transformation of AWS CDK into Technology-Agnostic Deployments* (UST-DeMaf). Currently deep-diving into GNNs, Transformers, Foundation Models, and Spatio-temporal GNNs.
 
-### Products
+### What I have shipped till now
 
-**[Stromleser](https://stromleser.de/)** — WiFi-enabled smart energy monitor. Plug & play, Tasmota-powered, Home Assistant integrated. Shipping across Germany.
+1. **Swapmails.com** — https://www.swapmails.com/  
+   *Tech-stack: Backend - AWS CDK, TS, JS | Frontend: React + Vite*
 
-**[SwapMails](https://swapmails.com/)** — Privacy-first serverless email platform. 1,000+ users, AES-256 encryption, GDPR-compliant. Built on AWS (Lambda, SES, DynamoDB).
+2. **SwapMails Chrome Extension** — https://chromewebstore.google.com/detail/swapmails-temporary-email/goakepekpodlebhhglpjflolneifhbjm?hl=en&pli=1  
+   *Tech-stack: JS, HTML, CSS*
+
+3. **apimyresume** — https://github.com/AjinkyaGokhale/apimyresume.git  
+   *Tech-stack: TS, Svelte, Typst, HTML, CSS, Docker*
+
+4. **esp-flasher-java** — https://github.com/AjinkyaGokhale/esp-flasher-java.git  
+   *Tech-stack: Java*
+
+5. **universal_meter_lib** — https://github.com/AjinkyaGokhale/universal_meter_lib.git  
+   *Tech-stack: C, C++*
+
+6. **Gesture-Recognition** — https://github.com/AjinkyaGokhale/Gesture-Recognition.git  
+   *Tech-stack: Python*
+
+### Currently working on
+
+1. **cdk-mps-plugin** — part of my Master's Thesis  
+   *Tech: Java*
+
+2. **mps-transformation-awscdk** — part of my Master's Thesis  
+   *Tech: Meta Programming System (JetBrains)*
+
+**Looking for a Full-time Opportunity from 1st November 2026.**
 
 ### Tech
 
