@@ -12,22 +12,28 @@ Master's student at **University of Stuttgart**, working on my thesis: *Model-Dr
 
 ### What I have shipped till now
 
-1. **Swapmails.com** — https://www.swapmails.com/  
-   *Tech-stack: Backend - AWS CDK, TS, JS | Frontend: React + Vite*
+1. **[Swapmails.com](https://www.swapmails.com/)**  
+   Privacy-first temporary email service with 1,000+ users. AES-256 encrypted, GDPR-compliant.  
+   *Tech-stack: Backend - AWS CDK, TypeScript, JavaScript | Frontend: React + Vite*
 
-2. **SwapMails Chrome Extension** — https://chromewebstore.google.com/detail/swapmails-temporary-email/goakepekpodlebhhglpjflolneifhbjm?hl=en&pli=1  
-   *Tech-stack: JS, HTML, CSS*
+2. **[SwapMails Chrome Extension](https://chromewebstore.google.com/detail/swapmails-temporary-email/goakepekpodlebhhglpjflolneifhbjm?hl=en&pli=1)**  
+   Browser extension for instant temporary email generation.  
+   *Tech-stack: JavaScript, HTML, CSS*
 
-3. **apimyresume** — https://github.com/AjinkyaGokhale/apimyresume.git  
-   *Tech-stack: TS, Svelte, Typst, HTML, CSS, Docker*
+3. **[apimyresume](https://github.com/AjinkyaGokhale/apimyresume)**  
+   A perfect Resume for any Job - Update resume over API using n8n or AI Agent for specific Job Description.  
+   *Tech-stack: TypeScript, Svelte, Typst, HTML, CSS, Docker*
 
-4. **esp-flasher-java** — https://github.com/AjinkyaGokhale/esp-flasher-java.git  
+4. **[esp-flasher-java](https://github.com/AjinkyaGokhale/esp-flasher-java)**  
+   Flash ESP32 firmware without command line. Auto-installs esptool, factory mode for batch flashing.  
    *Tech-stack: Java*
 
-5. **universal_meter_lib** — https://github.com/AjinkyaGokhale/universal_meter_lib.git  
+5. **[universal_meter_lib](https://github.com/AjinkyaGokhale/universal_meter_lib)**  
+   A universal library for smart energy meter reading.  
    *Tech-stack: C, C++*
 
-6. **Gesture-Recognition** — https://github.com/AjinkyaGokhale/Gesture-Recognition.git  
+6. **[Gesture-Recognition](https://github.com/AjinkyaGokhale/Gesture-Recognition)**  
+   Hand gesture recognition using Python and OpenCV, without the use of any datasets.  
    *Tech-stack: Python*
 
 ### Currently working on
