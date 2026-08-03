@@ -41,7 +41,7 @@ Master's student at **University of Stuttgart**, working on my thesis: *Model-Dr
 1. **cdk-mps-plugin** — part of my Master's Thesis  
    *Tech: Java*
 
-2. **mps-transformation-awscdk** — part of my Master's Thesis  
+2. **[mps-transformation-awscdk](https://github.com/UST-DeMAF/mps-transformation-awscdk)** — part of my Master's Thesis
    *Tech: Meta Programming System (JetBrains)*
 
 **Looking for a Full-time Opportunity from 1st November 2026.**
