@@ -38,7 +38,7 @@ Master's student at **University of Stuttgart**, working on my thesis: *Model-Dr
 
 ### Currently working on
 
-1. **cdk-mps-plugin** — part of my Master's Thesis  
+1. **[cdk-mps-plugin](https://github.com/UST-DeMAF/cdk-mps-plugin)** — part of my Master's Thesis  
    *Tech: Java*
 
 2. **[mps-transformation-awscdk](https://github.com/UST-DeMAF/mps-transformation-awscdk)** — part of my Master's Thesis
